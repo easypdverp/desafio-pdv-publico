@@ -1,5 +1,18 @@
 # Guia técnico da base
 
+<!-- easypdv:repository-status:start -->
+## Status e integrações
+
+| Categoria | Status e referências |
+| --- | --- |
+| Projeto | [![Branch main](https://img.shields.io/badge/branch-main-555555?logo=git&logoColor=white)](https://github.com/easypdverp/desafio-pdv-publico/tree/main) [![Repositório público](https://img.shields.io/badge/GitHub-p%C3%BAblico-555555?logo=github&logoColor=white)](https://github.com/easypdverp/desafio-pdv-publico) |
+| Ambientes | Nenhum workflow de entrega por ambiente identificado nas branches consultadas. [Consultar Actions](https://github.com/easypdverp/desafio-pdv-publico/actions). |
+
+As badges de status consultam o GitHub Actions e mostram a última execução do workflow no escopo indicado. Não representam uptime, versão implantada ou ausência de vulnerabilidades. Workflows manuais podem aparecer sem execução.
+
+<!-- easypdv:repository-status:end -->
+
+
 O enunciado com as cinco histórias, critérios de aceitação e entregas está em [Desafio técnico](rota-clara-lab/README.md).
 
 Este arquivo descreve o que existe, sem prescrever a solução dos chamados.
