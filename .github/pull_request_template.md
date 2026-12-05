@@ -1,22 +1,26 @@
-## Resumo
+## Problema e uso
 
-<!-- Em uma ou duas frases, diga o que mudou para quem usa o produto e por quê. Se houver uma tarefa relacionada, inclua o link. -->
+<!-- Qual problema foi resolvido e para quem? Descreva como usar a funcionalidade ou reproduzir o cenário corrigido. Para uma correção, indique o comportamento anterior e o esperado. Vincule a tarefa, se houver. -->
 
-## Como reproduzir
+## Mudanças e decisões
 
-<!-- Para correções, descreva o caminho mais curto até a falha. Remova esta seção quando ela não se aplicar. -->
+<!-- O que mudou e por que as principais decisões foram tomadas? -->
 
-1. Prepare o cenário inicial.
-2. Execute a ação que causava o problema.
-3. Descreva o que acontecia e o que deveria acontecer.
+## Impacto
 
-## O que mudou
+<!-- Quais telas, serviços ou fluxos podem ser afetados? Se a mudança for interna, indique o processo afetado. -->
 
-<!-- Explique a causa do problema e a decisão que o resolveu. Para uma funcionalidade, descreva a decisão que ajuda a entender o diff. -->
+## Validação
 
-## Como testei
+<!-- Em qual ambiente você testou a entrega? Descreva o cenário, os testes ou comandos executados e o resultado observado. Para uma correção, registre como verificou o comportamento antes e depois. -->
 
-<!-- Descreva o cenário que você exercitou e o resultado que observou. Para uma correção, identifique o teste que falhava antes e passou depois. -->
+## Limitações e pendências
+
+<!-- O que ficou de fora ou ainda precisa ser resolvido? Se não houver pendências conhecidas, escreva “Sem pendências conhecidas.” -->
+
+## Demonstração narrada (até 1min30s)
+
+<!-- Em toda PR, anexe ou vincule um vídeo narrado ou uma imagem acompanhada de narração em áudio. Mostre o que foi desenvolvido em até 90 segundos. Se a imagem e o áudio estiverem separados, inclua os dois aqui. -->
 
 ## Capturas de tela
 
@@ -34,3 +38,4 @@
 
 - [ ] Conferi a branch de destino e revisei o diff.
 - [ ] Registrei os testes realizados e os resultados observados.
+- [ ] Conferi que a demonstração está acessível, tem narração audível e dura no máximo 1min30s.
