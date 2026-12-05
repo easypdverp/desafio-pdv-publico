@@ -4,7 +4,7 @@
 
 ## Mudanças e decisões
 
-<!-- O que mudou e por que as principais decisões foram tomadas? -->
+<!-- O que mudou e por que as principais decisões foram tomadas? Para uma correção, explique a causa do problema. -->
 
 ## Impacto
 
@@ -12,7 +12,7 @@
 
 ## Validação
 
-<!-- Em qual ambiente você testou a entrega? Descreva o cenário, os testes ou comandos executados e o resultado observado. Para uma correção, registre como verificou o comportamento antes e depois. -->
+<!-- Em qual ambiente você testou a entrega? Descreva o cenário, os testes ou comandos executados e o resultado observado. Para uma correção, identifique o teste de regressão que falhava antes e passou depois. -->
 
 ## Limitações e pendências
 
